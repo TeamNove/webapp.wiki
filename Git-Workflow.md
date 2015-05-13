@@ -1,5 +1,3 @@
-# Git Workflow
-
 ## The Main Branches
 The two main branches are:
 
